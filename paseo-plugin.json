@@ -1,0 +1,5 @@
+{
+  "id": "workspace-tree",
+  "name": "Workspace Tree",
+  "requirements": { "paseo": ">=0.19.3" }
+}
