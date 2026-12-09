@@ -981,8 +981,10 @@ export function TreeView(view: PluginSidebarViewProps) {
                   e.ref.key === view.active.workspace?.key;
             const icon = layout.icons?.[e.id];
             const marker = e.color ?? layout.markers?.[e.id];
+            const showBranchStatus = e.kind === "agent" || closed;
+            const showUnread = showBranchStatus && unread.has(e.id);
             const showWorking =
-              working.has(e.id) && (e.kind === "agent" || closed);
+              showBranchStatus && working.has(e.id);
             const hasIconSlot = iconDepths.has(depth);
             const inset = Math.min(
               depth * indentStep,
@@ -1047,7 +1049,7 @@ export function TreeView(view: PluginSidebarViewProps) {
                     accessibilityRole="button"
                     accessibilityState={{ selected: active }}
                     accessibilityLabel={
-                      (unread.has(e.id)
+                      (showUnread
                         ? e.title +
                           (e.kind === "agent"
                             ? t("unread_response")
@@ -1153,7 +1155,7 @@ export function TreeView(view: PluginSidebarViewProps) {
                       alignItems: "center",
                     }}
                   >
-                    {unread.has(e.id) && (
+                    {showUnread && (
                       <View
                         testID="unread-response-dot"
                         style={{

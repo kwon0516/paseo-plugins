@@ -1,4 +1,4 @@
-﻿# Workspace Tree for Paseo
+# Workspace Tree for Paseo
 
 Keep chats from several machines in one collapsible sidebar. For example, put two projects under a **Client work** group, expand a workspace to see its chats, and jump straight to the chat that just finished. Moving a row changes its place in the sidebar. Its files, chat history and owning machine stay where they are.
 
@@ -22,7 +22,7 @@ Connect your desktop or phone to that daemon, allow Workspace Tree when prompted
 | Organize items | Use the header **+** to create a group. Use **… → Add subgroup** to nest it. Drag onto a container to move inside, or drop between rows to reorder. On a phone, hold the title of a group, machine, project or workspace before dragging. **… → Move to group** also works. |
 | Create a workspace or chat | The project **+** opens the project workspace flow. The workspace **+** creates and opens a chat. Choose **… → Add chat with provider** to specify the provider. |
 | Rename or archive | Choose **… → Rename** on a group, workspace or chat. Renaming a chat updates its Paseo tab. **… → Archive workspace** asks for confirmation. |
-| Find activity | A spinner marks a working chat, or the collapsed ancestor hiding it. A blue dot marks unread replies. Use **…** to mark chats read or unread. |
+| Find activity | A spinner marks a working chat, or the collapsed ancestor hiding it. A blue dot marks each visible unread chat. When a branch is collapsed, one dot on that row represents its hidden unread chats. Expanding or collapsing a row preserves read status. Use **…** to mark chats read or unread. |
 | Customize | Use **… → Icon** or choose one of nine marker colors. The four header controls fold groups, machines, projects and workspaces independently. Drag the controls to reorder them. |
 
 Clients connected to the same plugin host share the layout and markers. Expanded rows and toolbar order are stored per device.
@@ -39,7 +39,7 @@ The optional `"mac": true` setting selects `~/.local/bin/node` on the remote Mac
 
 ## Versions and development
 
-The repository's default branch is a directory of plugins. Use the explicit `workspace` ref when installing this plugin. To reproduce this release, substitute `workspace-v0.1.0` for the branch name. [Report a problem](https://github.com/kwon0516/paseo-plugins/issues) with your Paseo version, platform and steps to reproduce.
+The repository's default branch is a directory of plugins. Use the explicit `workspace` ref when installing this plugin. To reproduce this release, substitute `workspace-v0.1.1` for the branch name. [Report a problem](https://github.com/kwon0516/paseo-plugins/issues) with your Paseo version, platform and steps to reproduce.
 
 With Node.js 24 and npm:
 
